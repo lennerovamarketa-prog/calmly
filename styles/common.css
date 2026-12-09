@@ -49,7 +49,7 @@
   transform:skewX(-12deg) scale(1);
 }
 .desktop-nav a[aria-current="page"]{
-  color:#fffef6;
+  color:#9a9d64;
 }
 
 /* Čitelná navigace — stejné položky na desktopu i mobilu */
