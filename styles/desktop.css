@@ -1,0 +1,11 @@
+/* Webové a tabletové úpravy */
+@media(max-width:1100px){.container{width:calc(100% - 72px)}.header-inner{gap:25px}.motto{font-size:17px}.desktop-nav{gap:26px;font-size:14px}.intro{gap:38px}.intro-copy>p{font-size:14px}.bundle-overview{grid-template-columns:245px 1fr;gap:55px;padding-inline:35px}.bundle-copy h2{font-size:27px}.product-grid{gap:25px;padding-inline:5px}.product-copy h3{font-size:15px}.product-copy p:not(.eyebrow){font-size:10px}.contact-inner{gap:27px}.contact-links a{font-size:17px}.footer-logo{width:100px;height:100px}.footer-logo img{width:185px;height:188px;left:-42px;top:-43px}}
+
+
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.photo-frame:hover{translate:0 -5px;scale:1.025;box-shadow:0 14px 26px #4d523026}.team-photo:hover>img{transform:scale(1.025)}.team-photo>img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}}
+
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.team-photo-frame:hover>img{transform:scale(1.025)}}
+
+/* Rozmístění desktopové navigace */
+.desktop-nav{gap:32px;font-size:15px}
+.desktop-nav a{padding:12px 2px;letter-spacing:.02em}

@@ -1,0 +1,33 @@
+/* Mobilní a zmenšené tabletové úpravy */
+
+
+@media(max-width:850px){.motto{font-size:14px}.desktop-nav{gap:20px;font-size:13px}.brand-crop{width:90px;height:90px}.brand-crop img{width:168px;height:170px;left:-39px;top:-40px}.header-inner{min-height:110px;gap:18px}.intro{gap:28px}.intro-copy>p{font-size:12px;line-height:1.7}.bundle-overview{grid-template-columns:220px 1fr;gap:45px;padding-inline:20px}.bundle-copy h2{font-size:24px}.bundle-copy>p:not(.eyebrow):not(.price-line):not(.note){font-size:12px}.product-grid{grid-template-columns:repeat(4,1fr);column-gap:45px;row-gap:45px;padding-inline:40px}.product{grid-column:span 2}.product:nth-child(4){grid-column:span 2}.product:nth-child(5){grid-column:2/span 2}.product-copy h3{font-size:19px}.product-copy p:not(.eyebrow){font-size:12px}.contact-inner{grid-template-columns:1fr 1fr;gap:35px}.footer-logo{display:none}.pause-note{gap:20px}.pause-note p{font-size:21px}.leaves-pause,.leaves-pause-right{width:75px;height:68px}}
+
+@media(max-width:620px){html{scroll-padding-top:88px}.container{width:calc(100% - 40px)}.header-inner{min-height:88px;gap:15px}.brand-crop{width:72px;height:72px}.brand-crop img{width:134px;height:136px;left:-31px;top:-32px}.motto{font-size:12px;max-width:155px;margin-right:auto}.desktop-nav{display:none}.mobile-nav{display:block}.mobile-nav nav{top:88px}.intro{grid-template-columns:1fr;gap:28px;padding-block:29px 32px}.intro-copy h1{font-size:26px;margin-bottom:15px}.intro-copy>p{font-size:14px;line-height:1.75}.intro-copy>p+p{margin-top:20px}.team-photo{width:min(86%,300px)}.team-photo>img{aspect-ratio:1/1}.bundle-band{padding-block:37px 32px}.bundle-overview{grid-template-columns:1fr;gap:36px;padding-inline:10px}.bundle-photo{width:235px;justify-self:center}.leaves-bundle{width:100px;height:88px;left:-42px;bottom:-20px}.bundle-copy{text-align:center}.bundle-copy h2{font-size:26px;margin-top:10px}.bundle-copy>p:not(.eyebrow):not(.price-line):not(.note){font-size:13px}.price-line{justify-content:center}.contents{padding-top:38px}.contents-heading{margin-bottom:40px}.contents-heading h2{font-size:25px}.leaves-heading{display:none}.product-grid{grid-template-columns:repeat(4,1fr);gap:36px 13px;padding-inline:5px}.product{grid-column:span 2}.product:nth-child(4){grid-column:span 2}.product:nth-child(5){grid-column:2/span 2}.product-art{padding:6px;border-radius:14px}.product-art>img{border-radius:9px}.tape{width:83px;height:24px;top:-10px;left:calc(50% - 41px)}.tape-corner{left:auto;right:-15px;top:1px;width:100px;height:29px}.product-copy{padding-top:21px}.product-copy .eyebrow{font-size:6px;letter-spacing:.04em}.product-copy h3{font-size:16px}.product-copy p:not(.eyebrow){font-size:11px;line-height:1.8}.illustration-note{font-size:8px;margin-top:27px}.pause-note{min-height:125px;gap:8px}.pause-note p{font-size:17px;max-width:215px;text-align:center}.leaves-pause,.leaves-pause-right{width:51px;height:50px}.contact-band{padding-block:33px 28px}.contact-inner{grid-template-columns:1fr;gap:26px}.contact-inner h2{font-size:26px}.contact-inner>div>p:last-child{font-size:12px}.contact-links a{font-size:21px}.contact-links a:last-child{font-size:18px}.footer-bottom{font-size:8px;flex-wrap:wrap;padding-block:17px;row-gap:12px}}
+
+@media(max-width:360px){.container{width:calc(100% - 32px)}.motto{font-size:11px;max-width:140px}.header-inner{gap:9px}.intro-copy>p{font-size:13px}.product-grid{column-gap:10px}.product-copy h3{font-size:14px}.product-copy p:not(.eyebrow){font-size:10px}.contact-links a{font-size:18px}}
+
+
+
+
+
+@media(max-width:620px){.team-photo-frame{max-height:none}.leaves-product-one{left:-18px;bottom:-20px}.leaves-product-four{right:-16px;top:8px}}
+
+@media(max-width:620px){
+  .bundle-photo .tape-corner{width:106px;height:30px;top:-2px;right:-18px}
+  .bundle-photo .leaves-bundle{width:100px;height:88px;left:-42px;bottom:-23px}
+  .product-one .tape,.product-two .tape,.product-three .tape,.product-four .tape,.product-five .tape{width:83px;height:24px;top:-10px}
+  .product-one .tape{left:10%}
+  .product-two .tape{right:8%;left:auto}
+  .product-three .tape{left:11%}
+  .product-four .tape{right:7%;left:auto}
+  .product-five .tape{left:30%}
+  .leaves-product-one{width:76px;height:66px;left:-18px;bottom:-20px}
+  .leaves-product-four{width:76px;height:66px;right:-16px;top:8px}
+}
+
+/* Mobilní navigační panel */
+@media(max-width:620px){
+  .mobile-nav nav{padding:8px 20px 12px}
+  .mobile-nav nav a{font-size:16px;padding:11px 4px}
+}
