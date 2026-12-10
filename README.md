@@ -1,30 +1,28 @@
-# Calmly – HTML a CSS verze
+# Calmly – webová stránka v Nette
 
-Toto je samostatná HTML/CSS/JS verze bez frameworků. Obsahuje `index.html`, rozdělené soubory ve složkách `styles` a `js` a místní obrázky ve složce `images`.
+Web Calmly je postavený na PHP a frameworku Nette. Obsah stránky vykresluje Latte šablona, zatímco styly, JavaScript a obrázky jsou v adresáři `www`.
 
-## Spuštění v IntelliJ IDEA
+## Požadavky
 
-1. Otevři složku `calmly-html-css` v IntelliJ IDEA.
-2. Otevři soubor `index.html`.
-3. Klikni pravým tlačítkem a zvol **Open in Browser**.
+- PHP 8.1 nebo novější
+- Composer
 
-Nebo spusť v terminálu:
+## Spuštění
+
+V kořeni projektu spusť:
 
 ```bash
-python3 -m http.server 8000
+composer install
+php -S localhost:8000 -t www
 ```
 
-Potom otevři `http://localhost:8000`.
+Potom otevři `http://localhost:8000`. Veřejným kořenovým adresářem webserveru má být vždy `www`.
 
-Vzhled používá olivovou a krémovou barevnost podle Canvy, původní logo, lístečky, papírové pásky, dodanou týmovou fotografii a pět součástí balíčku. Fotografie se při najetí myší jemně zvětší a nadzvedne. Mobilní navigace funguje přes HTML prvky `details` a zájem o balíček přes HTML rozbalovací panel.
+## Struktura
 
-## Struktura souborů
-
-- `index.html` – společná HTML struktura pro desktop i mobil
-- `styles/common.css` – styly společné oběma režimům
-- `styles/desktop.css` – rozšíření a úpravy pro větší obrazovky
-- `styles/mobile.css` – rozložení a úpravy pro tablety a mobily
-- `js/mobile-nav.js` – malé rozšíření mobilního menu, původní navigaci přes `details` zachovává
-- `style.css` – kompatibilní vstupní soubor pro případné starší odkazy
-
-HTML záměrně zůstává jedno, aby se nevytvářely duplicitní desktopové a mobilní verze stejné stránky.
+- `app/Bootstrap.php` – konfigurace aplikace a DI kontejneru
+- `app/Presenters/HomepagePresenter.php` – presenter úvodní stránky
+- `app/Presenters/templates/` – Latte šablony stránky a jejího layoutu
+- `app/Router/RouterFactory.php` – směrování požadavků
+- `config/common.neon` – konfigurace Nette
+- `www/` – veřejný vstupní bod, CSS, JavaScript a obrázky
